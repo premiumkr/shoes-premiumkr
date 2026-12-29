@@ -55,6 +55,11 @@ Tabs: **All · Sneakers · Soccer Cleats · Slides & Slippers · Bulk Lots · Ni
 - Individual models (`shipMode: intl`): **FREE Worldwide Air Delivery on USD 500+** — under USD 500 the sheet shows `Add USD XXX more for FREE Worldwide Shipping (Min. $500 for Free Air Delivery)` with a progress bar; at USD 500+ it shows `✓ FREE Worldwide Air Delivery unlocked!`.
 - Bulk lots (`shipMode: cif`): **📦 CIF any seaport — bulk wholesale lot** — the sheet shows a CIF note instead of the USD 500 bar so the two terms are not confused.
 
+## EU size selection in the order sheet
+
+- Individual models (`sizeMode: select`, 69 SKUs): **EU 36–46 multi-select chips** (US approximation shown under each EU size) above the quantity tier block. Selected sizes show as `Selected: EU 40, 41, 42` and are carried into the WhatsApp order / quote message and the Proforma Invoice item line as `Sizes: EU 40, 41, 42`; with none selected they read `Sizes: TBD / confirm on WhatsApp`.
+- Bulk lots (`sizeMode: assorted`, 5 SKUs): `Assorted sizes (as listed)` plus that lot's own EU size range note (e.g. `EU 37 – 45, all sizes`).
+
 ## Contacts / links
 
 - WhatsApp: +82 10-9469-7255 · +82 10-9245-7255 (T/T bank details: HANA BANK, account name KY INTERNATIONAL — shown only in the bank fields)
